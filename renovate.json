@@ -33,6 +33,15 @@
       "datasourceTemplate": "github-releases",
       "extractVersionTemplate": "^v?(?<version>.*)$",
       "versioningTemplate": "semver-coerced"
+    },
+    {
+      "customType": "regex",
+      "managerFilePatterns": ["Dockerfile"],
+      "matchStrings": ["ARG DART_SASS_VERSION=(?<currentValue>\\S+)"],
+      "depNameTemplate": "dart-sass",
+      "packageNameTemplate": "sass/dart-sass",
+      "datasourceTemplate": "github-releases",
+      "versioningTemplate": "semver"
     }
   ]
 }

@@ -44,6 +44,8 @@ echo "0.160.0" > .hugo-version
 make build
 ```
 
+The local Docker image's Dart Sass version is `DART_SASS_VERSION` in the `Dockerfile` (CI installs the latest from snap). Renovate updates it.
+
 ## Architecture
 
 ### Content Structure

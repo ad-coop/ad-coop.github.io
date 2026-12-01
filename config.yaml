@@ -1,6 +1,6 @@
 baseURL: "https://adcoop.fr/"
 theme: "adcoop"
-languageCode: "fr-fr"
+locale: "fr-fr"
 enableRobotsTXT: true
 enableGitInfo: true
 

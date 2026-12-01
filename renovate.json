@@ -5,23 +5,9 @@
     {
       "matchManagers": ["github-actions"],
       "groupName": "GitHub Actions"
-    },
-    {
-      "matchManagers": ["npm"],
-      "matchFileNames": ["themes/adcoop/assets/**"],
-      "enabled": false
     }
   ],
   "customManagers": [
-    {
-      "customType": "regex",
-      "managerFilePatterns": ["themes/adcoop/assets/@popperjs/core/package.json"],
-      "matchStrings": ["\"version\":\\s*\"(?<currentValue>[^\"]+)\""],
-      "depNameTemplate": "@popperjs/core",
-      "packageNameTemplate": "@popperjs/core",
-      "datasourceTemplate": "npm",
-      "versioningTemplate": "npm"
-    },
     {
       "customType": "regex",
       "managerFilePatterns": [".go-version"],

@@ -15,15 +15,6 @@
   "customManagers": [
     {
       "customType": "regex",
-      "managerFilePatterns": ["themes/adcoop/assets/bootstrap/package.json"],
-      "matchStrings": ["\"version\":\\s*\"(?<currentValue>[^\"]+)\""],
-      "depNameTemplate": "bootstrap",
-      "packageNameTemplate": "bootstrap",
-      "datasourceTemplate": "npm",
-      "versioningTemplate": "npm"
-    },
-    {
-      "customType": "regex",
       "managerFilePatterns": ["themes/adcoop/assets/@popperjs/core/package.json"],
       "matchStrings": ["\"version\":\\s*\"(?<currentValue>[^\"]+)\""],
       "depNameTemplate": "@popperjs/core",

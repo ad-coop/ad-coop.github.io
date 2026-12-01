@@ -58,6 +58,8 @@ Custom theme based on "Up Business Theme" (MIT license). Key paths:
 - `assets/scss/` - Bootstrap 5 SCSS with custom styles
 - `static/` - Inter font family, static images
 
+Bootstrap is a Hugo module (`go.mod`), mounted into `assets/bootstrap/` by `module.imports` in `config.yaml`. Upgrade with `hugo mod get github.com/twbs/bootstrap@vX.Y.Z` (Renovate tracks it via `go.mod`).
+
 ### Configuration
 - `config.yaml` - Hugo config: base URL, menus, params, taxonomies (disabled)
 - `frontmatter.lastmod` uses `:git` - last modified dates from Git commits

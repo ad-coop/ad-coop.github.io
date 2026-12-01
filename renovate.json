@@ -5,6 +5,14 @@
     {
       "matchManagers": ["github-actions"],
       "groupName": "GitHub Actions"
+    },
+    {
+      "description": "Hugo modules are recorded as indirect in go.mod; RFS must match the copy Bootstrap vendors, so they update together",
+      "matchManagers": ["gomod"],
+      "matchPackageNames": ["github.com/twbs/bootstrap", "github.com/twbs/rfs"],
+      "matchDepTypes": ["indirect"],
+      "enabled": true,
+      "groupName": "Bootstrap"
     }
   ],
   "customManagers": [

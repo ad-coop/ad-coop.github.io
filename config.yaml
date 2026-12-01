@@ -95,3 +95,17 @@ frontmatter:
   publishDate:
   - publishDate
   - date
+
+module:
+  imports:
+    - path: github.com/twbs/bootstrap
+      mounts:
+        - source: scss
+          target: assets/bootstrap/scss
+        - source: dist/js/bootstrap.bundle.js
+          target: assets/bootstrap/js/bootstrap.bundle.js
+    # Go module zips drop vendor/ dirs, so Bootstrap's scss/vendor/_rfs.scss is restored from RFS itself
+    - path: github.com/twbs/rfs
+      mounts:
+        - source: scss.scss
+          target: assets/bootstrap/scss/vendor/_rfs.scss

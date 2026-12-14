@@ -23,7 +23,7 @@ RUN ARCH=$(echo ${TARGETARCH} | sed 's/amd64/amd64/;s/arm64/arm64/') && \
     rm /tmp/hugo.deb
 
 # Hugo's css.Sass requires Dart Sass
-ARG DART_SASS_VERSION=1.108.2
+ARG DART_SASS_VERSION=1.109.0
 RUN ARCH=$(echo ${TARGETARCH} | sed 's/amd64/x64/') && \
     wget -O /tmp/dart-sass.tar.gz "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-${ARCH}.tar.gz" && \
     tar -C /usr/local -xzf /tmp/dart-sass.tar.gz && \

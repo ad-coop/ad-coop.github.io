@@ -13,6 +13,11 @@
       "matchDepTypes": ["indirect"],
       "enabled": true,
       "groupName": "Bootstrap"
+    },
+    {
+      "description": "Bootstrap 5.3.9 uses red(), green() and blue(), which Dart Sass 2 removed",
+      "matchPackageNames": ["sass/dart-sass"],
+      "allowedVersions": "<2.0.0"
     }
   ],
   "customManagers": [

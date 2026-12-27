@@ -44,7 +44,7 @@ echo "0.160.0" > .hugo-version
 make build
 ```
 
-The local Docker image's Dart Sass version is `DART_SASS_VERSION` in the `Dockerfile` (CI installs the latest from snap). Renovate updates it.
+The Dart Sass version is `DART_SASS_VERSION` in the `Dockerfile`, used by both the local Docker image and CI. Renovate updates it, but stays on 1.x: Bootstrap 5.3.9 does not compile with Dart Sass 2.
 
 ## Architecture
 

@@ -73,6 +73,8 @@ Push to `main` triggers GitHub Actions workflow (`.github/workflows/hugo.yaml`):
 2. Builds with `hugo --gc --minify`
 3. Deploys to GitHub Pages
 
+Pull requests run the same build without deploying.
+
 Broken link checker runs weekly (Mondays 5:00 AM UTC).
 
 ## Content Patterns
